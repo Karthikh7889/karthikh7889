@@ -11,7 +11,7 @@
 <h1 align="center">Hi, I'm Karthik 👋</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2500&pause=800&color=22D3EE&center=true&vCenter=true&width=700&lines=Computer+Science+Student;Full+Stack+Developer;AI+%2F+ML+Explorer;Building+Real-World+Projects;Always+Learning+%F0%9F%9A%80" alt="Typing Animation">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2500&pause=800&color=22D3EE&center=true&vCenter=true&width=700&lines=Artificial+Intellingence+And+Data+Science;Full+Stack+Developer;AI+%2F+ML+Explorer;Building+Real-World+Projects;Always+Learning+%F0%9F%9A%80" alt="Typing Animation">
 </p>
 
 <p align="center">
