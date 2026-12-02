@@ -19,7 +19,7 @@
     <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github">
   </a>
 
-  <a href="mailto:your-real-email@gmail.com">
+  <a href="mailto:karthikh7889@gmail.com">
     <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white">
   </a>
 </p>
@@ -106,7 +106,7 @@
 
 <div align="center">
 
-💻 Full Stack Web Applications  
+💻 AI+Cyber Security Applications  
 🤖 AI & Machine Learning Projects  
 ⚡ Real-World Problem Solving  
 🌐 Modern Web Technologies
