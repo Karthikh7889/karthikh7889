@@ -32,8 +32,8 @@
 
 ## 🚀 About Me
 
-- 🎓 Computer Science Student
-- 💻 Interested in Full Stack Development
+- 🎓 Artificial Intellingence And Data Science
+- 💻 Interested in Cyber Security
 - 🤖 Exploring AI & Machine Learning
 - 🔥 Building real-world projects
 - 🌱 Always learning and experimenting
